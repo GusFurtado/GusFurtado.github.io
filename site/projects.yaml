@@ -46,7 +46,7 @@ packages:
 apps:
   - id: simulancer
     name: SimuLancer
-    url: https://www.gustavofurtado.com/SimuLancer/
+    url: https://simulancer.github.io/simulancer/
     title: Simu<em>Lancer</em>
     tagline:
       en: Discrete event simulation with YAML models
